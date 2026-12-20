@@ -12,65 +12,69 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
- ### STEP-1:  Start the sketch command
+Step 1: Main body
 
-   Select Sketch > Create Sketch.
+1. Create Sketch → pick the Top plane.
+2. Press R (2-Point Rectangle) and draw any rectangle from the origin.
+3. Press D and set it to 100 × 35.
+4. Finish Sketch.
+5. Press E (Extrude) → select the rectangle → Distance 40 → OK.
+6. <img width="533" height="826" alt="Screenshot 2026-11-30 214305" src="https://github.com/user-attachments/assets/b42279fa-6d23-4c7f-8b4c-b62fc13bc804" />
 
- ### STEP-2:  Select the Sketch Plane
 
-   Select the Front (XZ) Plane
+Step 2: Raised top section
 
-### STEP-3: Create a Rectangle 
+1. Sketch on the top face of the body.
+2. Draw the stepped rectangle outline from the top-view dimensions (the 15, 15, and 30 values).
+3. Finish Sketch → Extrude → Distance 10 → Operation: Join.
+4. <img width="680" height="602" alt="Screenshot 2026-11-30 215005" src="https://github.com/user-attachments/assets/c8656c85-1343-4320-8e18-bda962a58c01" />
 
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
 
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
+Step 3: Prism with 45° slope
 
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
+1. Sketch on the Front plane, which lets you draw the side profile.
+2. Use Line (L) to draw the shape with one sloped edge.
+3. Press D, click the sloped line and the adjacent horizontal line, and enter 45°.
+4. Finish Sketch → Extrude → Direction Symmetric, total distance 30 → Join.
+5. <img width="1065" height="470" alt="Screenshot 2026-11-30 215109" src="https://github.com/user-attachments/assets/377f9487-d125-47c4-bf32-1625c1f7eb32" />
 
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
 
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+Step 4: Lens (Ø50 × 20)
+
+1. Sketch on the front face (the long 100 face).
+2. Press C (Center Diameter Circle) → draw a circle → Dimension Ø50.
+3. Locate its center with D: measure from the edges using the drawing's offsets.
+4. Finish Sketch → Extrude → Distance 20 → Join.
+5. <img width="615" height="520" alt="Screenshot 2026-12-08 064736" src="https://github.com/user-attachments/assets/10c7336d-3d8f-42c9-b36f-6a2e29028933" />
+
+
+Step 5: Dial knob (Ø20)
+
+1. Sketch on the top face of the right-hand step.
+2. Draw a Ø20 circle.
+3. Dimension it 15 mm from each of the two edges.
+4. Finish Sketch → Extrude → Distance about 5 (it isn't dimensioned, so match the picture) → Join.
+5. <img width="311" height="342" alt="Screenshot 2026-12-08 063221" src="https://github.com/user-attachments/assets/a9d9d12f-ba96-43db-88da-ecbf43e87751" />
+
+
+Step 6: Small square (15 × 15)
+
+1. Sketch on the top face, at the left-rear corner.
+2. Draw a 15 × 15 rectangle and dimension it 15 mm from the edges.
+3. Finish Sketch → Extrude → about 5 → Join.
+4. <img width="1407" height="783" alt="Screenshot 2026-12-08 063035" src="https://github.com/user-attachments/assets/8887628e-63e4-4dad-80bf-0a6110f00496" />
+
+
+Step 7: Check
+
+1. Click the ViewCube corner to get the isometric view.
+2. Compare it to your drawing and fix any dimension by double-clicking the feature in the timeline.
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
 ## OUTPUT
+<img width="1920" height="1080" alt="Screenshot (69)" src="https://github.com/user-attachments/assets/9da3608f-9b04-4629-9dfa-bea5987bd986" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
